@@ -174,9 +174,15 @@
 
     .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 1.2rem;
-      margin-bottom: 2.5rem;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.1rem;
+      margin-bottom: 2.2rem;
+    }
+
+    @media (max-width: 760px) {
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
     }
 
     .card {
@@ -369,8 +375,15 @@
     .policy-list {
       list-style: none;
       display: grid;
-      gap: 0.75rem;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.9rem 1.4rem;
       margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 760px) {
+      .policy-list {
+        grid-template-columns: 1fr;
+      }
     }
 
     .policy-item {
@@ -741,13 +754,19 @@
       }
 
       .policy-list {
-        gap: 0.35rem !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 0.35rem 0.75rem !important;
+        margin-bottom: 0.55rem !important;
       }
 
       .policy-item {
-        padding: 0.32rem 0.6rem !important;
-        font-size: 0.95rem !important;
-        line-height: 1.5 !important;
+        padding: 0.35rem 0.55rem !important;
+        background: #F8FAFC;
+        border: 1px solid #E2E8F0;
+        border-radius: 6px;
+        font-size: 0.88rem !important;
+        line-height: 1.38 !important;
+        gap: 0.5rem !important;
       }
 
           .org-flowchart-card {
@@ -798,6 +817,12 @@
       .badge {
         padding: 0.25rem 0.55rem !important;
         font-size: 0.7rem !important;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 0.75rem !important;
+        margin-bottom: 1rem !important;
       }
 
       .card {
@@ -1004,14 +1029,15 @@
         background: #F8FAFC;
         border: 1px solid #E2E8F0;
         border-left: 3.5px solid #D97706;
-        padding: 0.9rem 1.1rem;
+        padding: 0.65rem 0.85rem !important;
+        gap: 0.25rem !important;
         break-inside: avoid;
         page-break-inside: avoid;
       }
 
       .project-card .title {
         color: #0F172A;
-        font-size: 1.05rem;
+        font-size: 1rem !important;
       }
 
       .project-card .partner {
@@ -1020,11 +1046,13 @@
 
       .project-card .scope {
         color: #475569;
+        font-size: 0.84rem !important;
+        line-height: 1.38 !important;
       }
 
       .policy-item {
         color: #334155;
-        font-size: 0.95rem;
+        font-size: 0.88rem;
         break-inside: avoid;
         page-break-inside: avoid;
       }
@@ -1348,7 +1376,7 @@
           <span class="lbl">Trade Licence No.</span>
           <span class="val" style="font-family:var(--f-m);color:var(--amber-lt)">CN-6891729</span>
         </div>
-        <div class="fact-item">
+        <div class="fact-item" style="grid-column: 1 / -1;">
           <span class="lbl">Typical Project Scope</span>
           <span class="val">Installations up to 72 floors (Super-High-Rise &amp; Heavy-Duty)</span>
         </div>
@@ -1360,7 +1388,7 @@
     </div>
 
     <!-- 03: What We Do -->
-    <div class="page-break-before"  style="margin-bottom:2.2rem;">
+    <div style="margin-bottom:1.6rem;">
       <h2 class="section-title">What We Do</h2>
       <p style="font-size:1.02rem;line-height:1.75;color:var(--steel-lt);margin-bottom:1.2rem">
         Our dedicated teams carry out full mechanical and electrical installation of passenger elevators, freight lifts, luxury villa elevators, and commercial escalators on behalf of leading OEMs.
@@ -1378,14 +1406,14 @@
     </div>
 
     <!-- 04: Capacity & Scale & Why Work With Us -->
-    <div style="margin-bottom:2.2rem;">
+    <div class="page-break-before" style="margin-bottom:1.8rem;">
       <h2 class="section-title">Capacity &amp; Scale</h2>
       <p style="font-size:1.02rem;line-height:1.75;color:var(--steel-lt);margin-bottom:1.2rem">
         Our installation crews are certified and equipped for vertical transport installations <strong>up to 72 floors (Super-High-Rise)</strong>, proven on landmark high-rise projects including the 72-storey Lusail Plaza Tower. Each crew transitions seamlessly upon completion, providing main contractors and OEM partners with dependable, bottleneck-free monthly throughput planning.
       </p>
 
-      <h2 class="section-title" style="margin-top:2rem;">Why Work With Us</h2>
-      <div class="grid-2">
+      <h2 class="section-title" style="margin-top:1.4rem;">Why Work With Us</h2>
+      <div class="grid-3">
         <div class="card">
           <h4>Established OEM Track Record</h4>
           <p>Long-standing installation and subcontracting partnerships with three of the global vertical transport leaders: TK Elevator, Otis, and Kone.</p>
@@ -1402,7 +1430,7 @@
     </div>
 
     <!-- 05: Our Installation Process -->
-    <div class="page-break-before"   style="margin-bottom:2.2rem;">
+    <div style="margin-bottom:1.8rem;">
       <h2 class="section-title">Our Installation Process</h2>
       <p style="font-size:1.02rem;line-height:1.75;color:var(--steel-lt);margin-bottom:1.2rem">
         Every installation follows a disciplined, staged process — refined over major regional vertical transport installations since 2021 — that keeps quality consistent, prevents site snags, and keeps handover timelines strictly predictable:
@@ -1432,13 +1460,13 @@
     </div>
 
     <!-- 06: Regional Track Record — Qatar Projects -->
-    <div class="page-break-before" style="margin-bottom:2.2rem;">
+    <div class="page-break-before" style="margin-bottom:1.1rem;">
       <h2 class="section-title">Regional Track Record — Qatar (Delivered Since 2021)</h2>
-      <p style="font-size:1.02rem;line-height:1.75;color:var(--steel-lt);margin-bottom:1.5rem">
+      <p style="font-size:0.96rem;line-height:1.55;color:var(--steel-lt);margin-bottom:0.85rem">
         Drawing upon an established regional execution presence active since 2021, our technical leadership and specialized installation teams have successfully delivered high-capacity, high-speed vertical transportation installations across Qatar's flagship infrastructure in collaboration with leading global OEMs:
       </p>
 
-      <div class="grid-3" style="margin-bottom:1.5rem">
+      <div class="grid-3" style="margin-bottom:0.9rem">
         <div class="project-card">
           <div class="title">Lusail Plaza Tower</div>
           <div class="scope">Turnkey mechanical installation, precision laser rail alignment, and commissioning of high-speed 72-storey twin-cabin elevator systems within Lusail's signature commercial skyscraper district.</div>
@@ -1455,9 +1483,9 @@
     </div>
 
     <!-- 07: Occupational Health & Safety (OSH) Policy -->
-    <div class="page-break-before"   style="margin-bottom:2.2rem;">
+    <div style="margin-bottom:1rem;">
       <h2 class="section-title">Occupational Health &amp; Safety (OSH) Policy</h2>
-      <p style="font-size:1.02rem;line-height:1.75;color:var(--steel-lt);margin-bottom:1.2rem">
+      <p style="font-size:0.96rem;line-height:1.55;color:var(--steel-lt);margin-bottom:0.8rem">
         <strong>Al Dirayah Electromechanical Services LLC</strong> is strictly committed to providing a safe, incident-free, and healthy working environment for all employees, subcontractors, and site visitors. Our operations comply fully with <strong>UAE Federal Decree-Law No. 33 of 2021</strong> on the Regulation of Labour Relations, <strong>Cabinet Resolution No. 33 of 2022</strong> concerning Occupational Health and Safety, and the <strong>Abu Dhabi Occupational Safety and Health System Framework (OSHAD-SF)</strong>.
       </p>
 
@@ -1495,7 +1523,7 @@
           <div><strong>Continuous Policy Review:</strong> Periodic review and updating of our OSH policy framework to incorporate new UAE statutory mandates and international engineering best practices.</div>
         </li>
       </ul>
-      <p style="font-size:0.95rem;line-height:1.65;color:var(--steel);font-style:italic">
+      <p style="font-size:0.88rem;line-height:1.45;color:var(--steel);font-style:italic">
         Responsibility for OSH implementation rests with executive management, supervised on-site by dedicated Project Engineers and Site Safety Officers, with every team member empowered to stop work if conditions are deemed unsafe.
       </p>
     </div>
